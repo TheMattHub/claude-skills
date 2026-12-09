@@ -66,7 +66,7 @@
         "source": "github",
         "repo": "TheMattHub/decks"
       },
-      "description": "Make presentations: brief and structure by kind, design in Claude Slides, finish and edit natively in PowerPoint, build on company templates. The PowerPoint steps need Windows with desktop PowerPoint.",
+      "description": "Make presentations: brief and structure by kind, design in Claude Slides, finish and edit natively in PowerPoint, build on company templates or generate templates from a look. The PowerPoint steps need Windows with desktop PowerPoint.",
       "category": "productivity",
       "metadata": {
         "icon": "./icons/decks.png"
