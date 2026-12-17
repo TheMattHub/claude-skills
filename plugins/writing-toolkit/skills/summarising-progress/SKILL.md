@@ -7,14 +7,16 @@ description: "Use when the user asks where a project, roadmap or long run stands
 
 ## Overview
 
-The reader wants to understand, in one screen, what is being built, why, how far it has got, and what needs them. The reply is a fixed shape, below. Anything that does not help them decide or understand stays out, however true it is.
+The reader wants to understand, in one screen, what is being built, why, how far it has got, and what needs them. Anything that does not help them decide or understand stays out, however true it is.
 
-## The reply, in this order
+The shape below is the default that has worked. Adapt it to the work: drop a part that has nothing to say, merge parts, or use a better picture when the work has a different form (a bug hunt, a single task, research). The two rules that always hold are the live state and the one-screen length.
+
+## The default reply, in this order
 
 1. **Headline:** one or two sentences: where it stands, in plain words.
 2. **Needs you:** only when something waits on the reader. Each item is a numbered question, with its options and your recommendation first. Put it here, before the charts, when it blocks work; otherwise put it last.
 3. **What and why:** one or two lines on what is being built and the problem it solves. Then one picture: either a list of features, each mapped to the question it answers for its user ("feature -> question"), or a small box diagram of the parts and who uses them. Never mix data flow and build order in one diagram.
-4. **Progress:** one chart in a code block, with at most eight rows. First find the level above the current work: the list of phases or items in the design, roadmap or plan the current work belongs to. Chart that list, done rows included. The tasks or steps inside the current phase are never rows, even when the reader asked about that phase alone; they go in the indented lines below it. Each row gets a bar and one status word: done, pushed, in progress, waiting, or shut. A row that is not done says why in a few words. Below the active row, at most four indented lines may list what is left in it. "Pushed" applies only to work that git shows on the remote.
+4. **Progress:** one chart in a code block, with at most eight rows. First find the level above the current work: the list of phases or items in the design, roadmap or plan the current work belongs to. Chart that list, done rows included, and put the tasks of the current phase in the indented lines below its row, even when the reader asked about that phase alone. Work with no level above it (one bug, one task) charts its own steps. Each row gets a bar and one status word: done, pushed, in progress, waiting, or shut. A row that is not done says why in a few words. Below the active row, at most four indented lines may list what is left in it. "Pushed" applies only to work that git shows on the remote.
 5. **Fit:** two to four bullets on whether the work follows the repository's rules and the roadmap's goal. Each bullet is a checked fact, with the check that shows it ("all 70 models give identical results", "the engine tests pass with the product removed").
 6. **Serves which user:** include this only if the repository names its users and their workflows (Naga Studio: `docs/USERS.md`, "walks"). Read that whole file. Give one line per feature: user -> the step of their walk it serves, named as the file names it. A feature that serves no named user is flagged, not hidden.
 7. **Done / next:** at most three bullets each, written as outcomes ("the engine writes the animated file"), not activities. What is still open is already in the progress chart.
