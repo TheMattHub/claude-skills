@@ -47,11 +47,13 @@ The plugin folders' own READMEs use a one-step form that adds the marketplace an
 | <img src="plugins/agent-waves/.claude-plugin/icon.png" width="72" alt=""> | `agent-waves` | Coordinating several Claude Code subagents on one repository: parallel branches, merges, independent review, long unattended runs | Advanced users who run multi-agent plans |
 | <img src="icons/decks.png" width="72" alt=""> | `decks` | Making presentations: brief and structure, design in Claude Slides, finishing in PowerPoint, company templates or templates generated from a look | Anyone who builds slide decks. The PowerPoint steps need Windows with desktop PowerPoint |
 | <img src="icons/naga.png" width="72" alt=""> | `naga` | Running a simulation study for a decision (how many machines, staff or docks; will a change cope with demand) with the Naga engine, and proving a line's PLC logic on an emulated plant in Open Industry Project | Anyone with a capacity or what-if question; automation engineers who test control logic. Needs Python and the engine: `pip install "nagasim[mcp]"` |
+| <img src="icons/thirsty-tokens.png" width="72" alt=""> | `thirsty-tokens` | Seeing the estimated energy, water and CO2e of your Claude Code, Codex CLI and Gemini CLI use in the status line, with gentle or evil commentary and optional pixel-art scenes | Anyone curious about what their tokens cost the planet. Needs Python 3.8+ and bash (Git Bash on Windows) |
 
-The last two live in their own repositories and are only listed here, so installing them fetches from those repositories:
+The last three live in their own repositories and are only listed here, so installing them fetches from those repositories:
 
 - `decks` comes from [TheMattHub/decks](https://github.com/TheMattHub/decks). Its scripts drive the PowerPoint installed on your machine, and `uv` downloads their Python packages on first run; its README lists the requirements.
 - `naga` takes the `simulation-study` and `emulating-plc-logic-in-oip` skills from [TheMattHub/naga](https://github.com/TheMattHub/naga) (Apache-2.0) and follows that repository's main branch. While the plugin is enabled, Claude Code starts the engine's tool server on your machine in every session (`naga mcp --tools study --root <your project folder>`). The server reads and writes model and study files only inside that folder, and network access is off. If the `naga` command is not installed, `/mcp` shows the plugin's server as failed to connect until you install the engine; the skill still loads. Keep the engine up to date (`pip install -U "nagasim[mcp]"`) so it matches the skills. The PLC skill also needs the Open Industry Project desktop app and the OPC UA reader (`pip install "nagasim[opcua,mcp]"`).
+- `thirsty-tokens` comes from the `plugins/thirsty-tokens` folder of [TheMattHub/footprint](https://github.com/TheMattHub/footprint) (MIT). It adds a command, not a skill: after installing, run `/thirsty-tokens:thirsty statusline` once to turn on the status line. After each response a hook (a script Claude Code runs by itself) counts tokens from the logs already on your machine; by default it makes no network calls and uses no model tokens. If you already installed it from its own marketplace, remove that copy first (`claude plugin uninstall thirsty-tokens@thirsty-tokens`, or `claude plugin uninstall footprint@footprint` if it still has its old name), otherwise you have two copies, and an old Footprint one also keeps running its own hook. Your counts and settings stay.
 
 ## Which ones should I install first?
 
@@ -107,4 +109,4 @@ claude plugin validate . --strict
 
 ## Licence and credits
 
-[MIT](LICENSE). The two plugins listed from other repositories carry their own licences (`decks`: MIT; `naga`: Apache-2.0).
+[MIT](LICENSE). The three plugins listed from other repositories carry their own licences (`decks`: MIT; `naga`: Apache-2.0; `thirsty-tokens`: MIT).

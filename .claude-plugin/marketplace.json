@@ -1,6 +1,6 @@
 {
   "name": "thematthub",
-  "description": "Skills for Claude Code from real project work: writing, document export, publishing repositories, shareable web pages, presentations, simulation studies, plant data and LLM integration.",
+  "description": "Skills for Claude Code from real project work: writing, document export, publishing repositories, shareable web pages, presentations, simulation studies, plant data, LLM integration and the footprint of your AI use.",
   "owner": {
     "name": "Matteo Brunetti"
   },
@@ -116,6 +116,23 @@
       ],
       "metadata": {
         "icon": "./icons/naga.png"
+      }
+    },
+    {
+      "name": "thirsty-tokens",
+      "displayName": "Thirsty Tokens",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/TheMattHub/footprint.git",
+        "path": "plugins/thirsty-tokens"
+      },
+      "description": "See the estimated energy, water and CO2e of your AI coding (Claude Code, Codex CLI, Gemini CLI) in your status line, with gentle or evil commentary and optional pixel-art scenes. Counts on your machine, with no model tokens by default. Needs Python 3.8+ and bash (Git Bash on Windows).",
+      "category": "productivity",
+      "homepage": "https://github.com/TheMattHub/footprint",
+      "repository": "https://github.com/TheMattHub/footprint",
+      "license": "MIT",
+      "metadata": {
+        "icon": "./icons/thirsty-tokens.png"
       }
     }
   ]
