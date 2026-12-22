@@ -34,13 +34,12 @@
 
 ## Restart trigger (CronCreate)
 
-Ask before scheduling (Going unattended, step 2): one question, then wait. It states the
-wake-up every 30 minutes that restarts work in this session, how it ends (the session, a reboot
-or 7 days), that agents will run and use tokens while the user is away, and whether leftover
-worker processes linked to this repository may be stopped during the run. Write the answers in
-the run log (`Permissions: wake-up yes/no; stop leftovers yes/no`; the second also covers hung
-child processes of your own agents). The wake prompt below reads
-that line.
+A request to work autonomously or while the user is away is the permission for the wake-up (Going
+unattended, step 2). Set it, then tell the user: it wakes every 30 minutes to restart work in this
+session, it ends with the session, a reboot or after 7 days, and agents will run and use tokens while
+they are away. Stopping leftover worker processes linked to this repository needs its own yes, which
+also covers hung child processes of your own agents. Write both in the run log
+(`Permissions: wake-up yes/no; stop leftovers yes/no`). The wake prompt below reads that line.
 
 Measured cost of one wake with nothing to do, coordinator context ~300k tokens. Equivalents
 follow API weights (1-hour cache write 2x, read 0.1x); the subscription meter is assumed to

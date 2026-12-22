@@ -1,7 +1,7 @@
 {
   "name": "agent-waves",
   "displayName": "Agent Waves",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Coordinate several Claude Code subagents on one repository, with parallel branches, merges and independent review, including long runs while you are away.",
   "author": {
     "name": "Matteo Brunetti"

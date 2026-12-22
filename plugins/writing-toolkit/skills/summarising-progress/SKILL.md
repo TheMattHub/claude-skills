@@ -23,7 +23,7 @@ The shape below is the default that has worked. Adapt it to the work: drop a par
 
 ## Rules for every part
 
-- **Length:** at most 40 lines in all, code blocks included. When it runs over, shorten "done / next" first and the fit bullets second.
+- **Length:** one screen, code blocks included. When it runs over, shorten "done / next" first and the fit bullets second.
 - **Labels:** commit hashes, task numbers, review codes (I1, M3) and decision or bug IDs appear only where the reader acts on them. Everywhere else, say what the thing is.
 - **Live state:** take the state from a fresh check (git log, running agents, the last test output), not from memory or an old log. Anything not yet verified is written "running" or "not checked yet", never "done".
 - **Charts:** plain text in a code block (block bars `██░░`, box lines), so a terminal shows them.
@@ -34,7 +34,7 @@ The shape below is the default that has worked. Adapt it to the work: drop a par
 | Mistake | Fix |
 |---|---|
 | A progress chart per task | One row per roadmap phase; the active one gets up to four indented lines |
-| A 50-line reply | Count the lines; cut "done / next", then the fit bullets |
+| A reply longer than one screen | Cut "done / next", then the fit bullets |
 | "What and why" last, or missing | It comes right after the headline, with its picture |
 | Decisions mixed with FYI items | Questions only, with options and a recommendation |
 | Fixes still running called "done" | Check the live state; write "running" |

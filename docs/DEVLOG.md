@@ -62,3 +62,7 @@ IDs are stable; prefix `MK`.
   files differ from the published branch and its version does not.
 - 2026-12-22: `thirsty-tokens` listed from its own repository, TheMattHub/footprint (a command and
   hooks, no skills). Its icon is kept in `icons/`, like those of `decks` and `naga`.
+- 2026-12-22: `agent-waves` 0.1.1: a request for autonomous work is the permission for the 30-minute
+  wake-up; stopping processes still needs its own yes. `writing-toolkit` 0.2.1: `summarising-progress`
+  sets its length as one screen instead of a line count. README and guide 3 point to Anthropic's
+  official `skill-creator` for writing skills.

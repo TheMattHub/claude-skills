@@ -46,20 +46,20 @@ One agent, or several agents that only read (exploration, research). Spawn them 
 ## Going unattended
 
 When the user says they will be away and the run should keep going, do these steps before the
-first dispatch. Nothing is scheduled until the user has answered step 2.
+first dispatch.
 
 1. Write the run log (outside git: add `.superpowers/` to `.git/info/exclude`) and end it with a `NEXT:` line (`references/unattended-runs.md`).
-2. Ask the user one question and wait for the answer. State exactly what you would set up: a
-   wake-up every 30 minutes that restarts work in this session; it ends with the session, a
-   reboot or after 7 days; agents will run and use tokens while the user is away; and whether you
-   may also stop leftover worker processes linked to this repository, and hung child processes
-   of your own agents, during the run. Record the answers in the run log. If the user declines the wake-up, do not schedule it.
-3. If agreed, `CronCreate` with cron `13,43 * * * *`, recurring, and the wake prompt from the
+2. Settle the permissions and record them in the run log. A request to work autonomously, overnight or
+   while the user is away is itself the permission for the wake-up: set it without asking, unless the
+   user or their instructions say otherwise. Stopping processes is a separate permission: leftover
+   worker processes linked to this repository, and hung child processes of your own agents, may be
+   stopped only if the user has said so. Ask only while the user is still there; with no answer, record "no".
+3. `CronCreate` with cron `13,43 * * * *`, recurring, and the wake prompt from the
    reference, naming this run's log. Skip this if a trigger already covers the run (`CronList`).
    The wake prompt runs the cleanup with `-Stop -RepoRoot` only if the run log records that
    permission; otherwise it runs the dry run and writes the list to the log.
 4. Tell the user in one block: the trigger is set (every 30 min, ends with the session, a reboot
-   or 7 days); **"Type `/compact` now: I cannot run it, and a small context makes every wake
+   or 7 days, and agents use tokens while they are away) and how to cancel it; **"Type `/compact` now: I cannot run it, and a small context makes every wake
    ~5x cheaper"**; set "never sleep" on mains power.
 5. At the end of the run, `CronDelete` the trigger and report.
 

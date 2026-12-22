@@ -59,7 +59,7 @@ Every installed skill's description is sent with every request, whether or not y
 
 ## Write your own first skill
 
-A skill is a folder with a `SKILL.md` file that starts with two fields between lines of three dashes: `name` (the folder name) and `description` (what the skill does and when to use it, with the words you would naturally say). The rest of the file is plain instructions. Put the folder under `.claude/skills/` in a project to share it with that project, or in your personal skills folder to use it everywhere. Claude Code finds it without a plugin. Keep the file short: once loaded, its text stays in the conversation, so every line has a recurring cost. The official [skills page](https://code.claude.com/docs/en/skills.md) has a full worked example and how to test that the skill triggers.
+A skill is a folder with a `SKILL.md` file that starts with two fields between lines of three dashes: `name` (the folder name) and `description` (what the skill does and when to use it, with the words you would naturally say). The rest of the file is plain instructions. Put the folder under `.claude/skills/` in a project to share it with that project, or in your personal skills folder to use it everywhere. Claude Code finds it without a plugin. Keep the file short: once loaded, its text stays in the conversation, so every line has a recurring cost. The official [skills page](https://code.claude.com/docs/en/skills.md) has a full worked example and how to test that the skill triggers. Anthropic's official `skill-creator` plugin can write and test the skill with you: `/plugin install skill-creator@claude-plugins-official`.
 
 ## A plugin runs with your permissions
 

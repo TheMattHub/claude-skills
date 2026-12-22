@@ -67,9 +67,11 @@ These come from Anthropic's official marketplace, which Claude Code already know
 | --- | --- | --- |
 | `superpowers` | A plan-first way of working: `brainstorming` (clarify a request before building), `writing-plans` (turn it into a step-by-step plan), `systematic-debugging` (find the root cause before fixing), and twelve more skills | About 850 tokens in every session for 15 skills, plus a session-start hook that tells Claude to look for a matching skill before each task. |
 | `frontend-design` | Design guidance for web interfaces. The `web-pages` skills use it when it is installed | One skill |
+| `skill-creator` | Writes, improves and tests your own skills | One skill |
 
 ```text
 /plugin install superpowers@claude-plugins-official
+/plugin install skill-creator@claude-plugins-official
 ```
 
 ## New to Claude?
