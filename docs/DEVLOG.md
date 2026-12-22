@@ -13,9 +13,9 @@ Version 0.1.0 of every plugin kept in this repository (`docs-export`: 0.2.0, `ll
 | plant-data | connecting-to-plant-data |
 | llm-integration | integrating-llms |
 
-`decks` and `naga` are listed in the marketplace from their own repositories
+`decks`, `naga` and `footprint` are listed in the marketplace from their own repositories
 (`TheMattHub/decks`; the `simulation-study` skill folder of `TheMattHub/naga`, with the engine's MCP
-server declared in the marketplace entry).
+server declared in the marketplace entry; the `plugins/footprint` folder of `TheMattHub/footprint`).
 
 ## Checks
 
@@ -60,3 +60,5 @@ IDs are stable; prefix `MK`.
 - 2026-11-27: `integrating-llms` gets the picker benchmark reference (`llm-integration` 0.1.1).
   The edit reached no installed copy until the bump, so `check_repo.py` now fails when a plugin's
   files differ from the published branch and its version does not.
+- 2026-12-22: `footprint` listed from its own repository (a command and hooks, no skills). Its icon is
+  kept in `icons/`, like those of `decks` and `naga`.
