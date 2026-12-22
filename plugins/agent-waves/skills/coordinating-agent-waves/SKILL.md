@@ -53,7 +53,9 @@ first dispatch.
    while the user is away is itself the permission for the wake-up: set it without asking, unless the
    user or their instructions say otherwise. Stopping processes is a separate permission: leftover
    worker processes linked to this repository, and hung child processes of your own agents, may be
-   stopped only if the user has said so. Ask only while the user is still there; with no answer, record "no".
+   stopped only if the user has said so. A standing permission in their instructions or memory counts:
+   record "yes" and do not ask again. Otherwise ask only while the user is still there; with no answer,
+   record "no".
 3. `CronCreate` with cron `13,43 * * * *`, recurring, and the wake prompt from the
    reference, naming this run's log. Skip this if a trigger already covers the run (`CronList`).
    The wake prompt runs the cleanup with `-Stop -RepoRoot` only if the run log records that

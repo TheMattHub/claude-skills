@@ -11,6 +11,9 @@ their own:
 
 So the state lives in a file, and messages only say "the board changed".
 
+Threads of one Claude project already have a coordinator that carries messages between them. There,
+follow the project's own rules for branches and merges, and skip the integrator and the board.
+
 ## Roles: one integrator, any number of producers
 
 - **The integrator** owns the base branch and every outward step: merges, pushes of the base,

@@ -38,7 +38,8 @@ A request to work autonomously or while the user is away is the permission for t
 unattended, step 2). Set it, then tell the user: it wakes every 30 minutes to restart work in this
 session, it ends with the session, a reboot or after 7 days, and agents will run and use tokens while
 they are away. Stopping leftover worker processes linked to this repository needs its own yes, which
-also covers hung child processes of your own agents. Write both in the run log
+also covers hung child processes of your own agents; a standing permission in the user's instructions
+or memory is that yes. Write both in the run log
 (`Permissions: wake-up yes/no; stop leftovers yes/no`). The wake prompt below reads that line.
 
 Measured cost of one wake with nothing to do, coordinator context ~300k tokens. Equivalents
