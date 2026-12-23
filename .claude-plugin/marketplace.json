@@ -14,7 +14,8 @@
     "thematthub-decks": "decks",
     "thematthub-naga": "naga",
     "thematthub-agent-waves": "agent-waves",
-    "system1": null
+    "system1": null,
+    "thirsty-tokens": "footprint"
   },
   "plugins": [
     {
@@ -119,12 +120,12 @@
       }
     },
     {
-      "name": "thirsty-tokens",
-      "displayName": "Thirsty Tokens",
+      "name": "footprint",
+      "displayName": "Footprint AI",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/TheMattHub/footprint.git",
-        "path": "plugins/thirsty-tokens"
+        "path": "plugins/footprint"
       },
       "description": "See the estimated energy, water and CO2e of your AI coding (Claude Code, Codex CLI, Gemini CLI) in your status line, with gentle or evil commentary and optional pixel-art scenes. Counts on your machine, with no model tokens by default. Needs Python 3.8+ and bash (Git Bash on Windows).",
       "category": "productivity",
@@ -132,7 +133,7 @@
       "repository": "https://github.com/TheMattHub/footprint",
       "license": "MIT",
       "metadata": {
-        "icon": "./icons/thirsty-tokens.png"
+        "icon": "./icons/footprint.png"
       }
     }
   ]
