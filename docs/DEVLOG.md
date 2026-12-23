@@ -13,9 +13,9 @@ Version 0.1.0 of every plugin kept in this repository (`docs-export`: 0.2.0, `ll
 | plant-data | connecting-to-plant-data |
 | llm-integration | integrating-llms |
 
-`decks`, `naga` and `thirsty-tokens` are listed in the marketplace from their own repositories
+`decks`, `naga` and `footprint` are listed in the marketplace from their own repositories
 (`TheMattHub/decks`; the `simulation-study` skill folder of `TheMattHub/naga`, with the engine's MCP
-server declared in the marketplace entry; the `plugins/thirsty-tokens` folder of `TheMattHub/footprint`).
+server declared in the marketplace entry; the `plugins/footprint` folder of `TheMattHub/footprint`).
 
 ## Checks
 
@@ -66,3 +66,5 @@ IDs are stable; prefix `MK`.
   wake-up; stopping processes still needs its own yes. `writing-toolkit` 0.2.1: `summarising-progress`
   sets its length as one screen instead of a line count. README and guide 3 point to Anthropic's
   official `skill-creator` for writing skills.
+- 2026-12-23: `thirsty-tokens` renamed `footprint` (Footprint AI), as in its own repository. The `renames` entry
+  moves installed copies over.
